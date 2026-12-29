@@ -19,6 +19,10 @@
     "브랜드 이야기와 룩북을 쇼핑 흐름 안에 녹인 아동복 웹": "A kidswear site that weaves brand story and lookbook into shopping",
     "버라이어티팩 · 썸머 세일 · 신규 유입 · 피드, 캠페인 4개의 GFA 배너": "GFA banners for four campaigns: Variety Pack, Summer Sale, New Customers, Feed",
     "깃털 잠옷 · 커플잠옷 · 여름잠옷 후기, 잠옷 Meta 광고 배너": "Meta ad banners for pajamas: Feather, Couple, Summer Review",
+    "담당 업무": "Role", "기여도": "Contribution", "100% (개인 프로젝트)": "100% (personal project)", "배너 디자인": "Banner design", "디자인 100%": "Design 100%",
+    "사용자 조사, UX 설계, 디자인 시스템, UI 디자인": "User research, UX design, design system, UI design",
+    "설문·사용자 조사, 정보 구조 설계, 디자인 시스템, UI 디자인": "Survey and user research, information architecture, design system, UI design",
+    "시장·경쟁사 조사, 디자인 시스템, 웹 UI 디자인": "Market and competitor research, design system, web UI design",
     "전체": "All", "분류": "Category",
     // Home
     "보고,": "at a glance,", "알고,": "you get it,", "손이 먼저 움직이게.": "and your hand moves first.", "화면은,": "A screen", "설명이 필요 없게,": "should need no manual,", "손이 먼저 알게.": "so your hand knows first.",

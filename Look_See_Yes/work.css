@@ -55,6 +55,10 @@
 .wk-head__title { margin-top: 20px; font: 700 48px/1 var(--font); letter-spacing: -.04em; }
 .wk-head__desc { margin-top: 8px; font: 500 15px/1.4 var(--font); }
 .wk-head__meta { margin-top: 4px; font: 500 13px/1.4 var(--font); color: rgba(22,22,22,.62); }
+.wk-head__role { display: grid; gap: 6px; margin-top: 16px; font: 600 14px/1.5 var(--font); }
+.wk-head__role div { display: grid; grid-template-columns: 72px 1fr; }
+.wk-head__role dt { font-weight: 500; color: rgba(22,22,22,.62); }
+.wk-head__role dd { margin: 0; }
 
 /* Label -> current item connector */
 .wk-row { position: relative; display: grid; grid-template-columns: 150px 1fr; align-items: start; }
